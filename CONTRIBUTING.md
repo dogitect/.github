@@ -4,7 +4,7 @@ Read this before you open an issue or a pull request.
 
 ## Orientation
 
-These repositories come from my work as a Venture Builder in AI and cloud computing, and from research I publish on my personal website. I start a project when I need it for a venture or for that research. You are welcome to use it.
+I start these projects to solve problems I encounter in my work as an AI & Cloud Solutions Architect or in the research I publish on my personal website. You’re welcome to use them.
 
 I maintain these repositories on my own. I read what you send. I can't promise a fast reply, a fix, or a release. If a thread stays quiet, I haven't had time to respond yet.
 
@@ -22,7 +22,7 @@ Include enough detail to understand the situation without guessing. A clear repo
 
 Discuss a change with me before you open a pull request. These projects follow my own work, and I only take on maintenance I can support. If I close a pull request, that is about scope and time.
 
-To use a change in your own project, fork the repository. The MIT license allows this, including for a commercial product. You don't need to ask. Keep the copyright and license notice.
+If you need a change sooner, you can maintain your own fork under the project's license.
 
 If we already agreed on the change, open a pull request.
 
@@ -32,4 +32,4 @@ Be respectful in issues, pull requests, discussions, and direct messages. The [C
 
 ## Contact
 
-contact@dogitect.com
+If a project helped you, I’d love to hear about it at [leonxia@dogitect.com](mailto:leonxia@dogitect.com).
