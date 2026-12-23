@@ -1,33 +1,25 @@
-# Community health files
+# Leon Xia’s open-source projects
 
-Default community health files for the public repositories on this account.
+I’m an AI & Cloud Solutions Architect. Here I share tools I use in my work, along with code and notes from the research I publish on [my website](https://dogitect.com/).
 
-## About
+[Explore my repositories](https://github.com/dogitect?tab=repositories) · [Sponsor my work on GitHub](https://github.com/sponsors/dogitect)
 
-I am a Venture Builder in AI and cloud computing. I also publish research on my personal website.
+## Using my work
 
-These repositories are tools for that work. A repository can include the code or notes for research I publish on my site.
+I use the MIT License by default for my personal projects. Check each repository for its specific license and any exceptions.
 
-I build these projects to solve problems in my own work. You can use them under the MIT license. I update a repository when the work needs it, not on a fixed schedule. I maintain the repositories on my own, so a reply can take time, and a repository might not change for a while.
+You’re welcome to use, modify, redistribute, and sell my MIT-licensed software. Include the copyright and permission notices in all copies or substantial portions of the software.
+
+If you use one of my projects, I’d appreciate a mention in your acknowledgments. My name, Leon Xia, and a link to the project are plenty. This extra credit is optional.
+
+## Tell me what you built
+
+If a project helped you, I’d love to hear what you used it for and how it worked out. Email me at [leonxia@dogitect.com](mailto:leonxia@dogitect.com). I’m also available to discuss consulting if you’re using my work in a commercial product.
 
 ## Contributing
 
-Open an issue to report a bug, ask a question, or suggest a change. I read issues and reply when I can.
+Open an issue in the relevant repository to report a bug, ask a question, or suggest a change. Please discuss changes with me before opening a pull request. I maintain these projects on my own, so replies can take time and releases follow no fixed schedule.
 
-Discuss a change with me before you open a pull request. I merge a change after we agree on it. This keeps the project aligned with the work it supports, and it keeps maintenance at a level I can sustain.
+This repository provides the default [contribution guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), and [security policy](SECURITY.md) for my public repositories. This repository is licensed under the [MIT License](LICENSE).
 
-If you need the change now, fork the repository. The MIT license lets you use, modify, and redistribute the code, including for commercial use. Keep the copyright and license notice.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide. See [LICENSE](LICENSE) for the license text.
-
-## Security
-
-Email a vulnerability to **contact@dogitect.com**. Don't report it in a public issue. See [SECURITY.md](SECURITY.md).
-
-## Contact
-
-contact@dogitect.com
-
-## License
-
-MIT &copy; Leon Xia
+Please report vulnerabilities privately to [contact@dogitect.com](mailto:contact@dogitect.com).
