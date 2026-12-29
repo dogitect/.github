@@ -1,35 +1,29 @@
 # Contributing
 
-Read this before you open an issue or a pull request.
+I maintain these projects on my own. Please discuss a change with me before opening a pull request so we can agree on the scope and what I can maintain. I read what you send, but I can't promise a quick reply, a fix or a release date.
 
-## Orientation
+## Start a discussion
 
-I start these projects to solve problems I encounter in my work as an AI & Cloud Solutions Architect or in the research I publish on my personal website. You’re welcome to use them.
+Check the project's own guidance first. Search its existing issues and add any new details to a relevant thread. If you need to open an issue, choose the option that fits.
 
-I maintain these repositories on my own. I read what you send. I can't promise a fast reply, a fix, or a release. If a thread stays quiet, I haven't had time to respond yet.
+- **Bug report** — Include a version or commit, the shortest steps to reproduce the problem and what you expected and observed.
+- **Feature request** — Explain what you're trying to do and what a useful result would look like. A proposed solution is optional.
+- **Question** — Use a blank issue. Describe what you've tried and where you need help.
 
-## Issues
+If issues are disabled, follow the project's contact instructions or [email me](mailto:leonxia@dogitect.com). Please name the project in the subject line.
 
-Open an issue to:
+## Keep sensitive information private
 
-- Report a bug
-- Ask how something works
-- Suggest a change
+Follow the project's security policy for suspected vulnerabilities. If it has no reporting instructions, use my [security policy](SECURITY.md). Keep vulnerability details out of public issues and pull requests.
 
-Include enough detail to understand the situation without guessing. A clear report saves time for both of us.
+Remove credentials, personal data and confidential information from examples, logs and screenshots. The [code of conduct](CODE_OF_CONDUCT.md) applies to issues, pull requests, discussions and direct messages. Report conduct concerns privately to [contact@dogitect.com](mailto:contact@dogitect.com).
 
-## Pull requests
+## Open a pull request
 
-Discuss a change with me before you open a pull request. These projects follow my own work, and I only take on maintenance I can support. If I close a pull request, that is about scope and time.
+Once we've agreed on the change, keep the pull request focused on that work.
 
-If you need a change sooner, you can maintain your own fork under the project's license.
+1. Link the issue with `Refs #123`. If issues are disabled, summarise the agreed scope without quoting private correspondence.
+2. Explain what changes and why. Follow the project's style and update affected documentation and tests.
+3. Describe the checks you ran, the results and anything you couldn't verify.
 
-If we already agreed on the change, open a pull request.
-
-## Conduct
-
-Be respectful in issues, pull requests, discussions, and direct messages. The [Code of Conduct](CODE_OF_CONDUCT.md) applies to all of them.
-
-## Contact
-
-If a project helped you, I’d love to hear about it at [leonxia@dogitect.com](mailto:leonxia@dogitect.com).
+If I can't take on a change or you need it sooner, you can maintain a fork under the project's licence.

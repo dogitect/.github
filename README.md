@@ -1,25 +1,27 @@
-# Leon Xia’s open-source projects
+# Community guidelines for my projects
 
-I’m an AI & Cloud Solutions Architect. Here I share tools I use in my work, along with code and notes from the research I publish on [my website](https://dogitect.com/).
+This repository provides default [contribution guidelines](CONTRIBUTING.md), a [code of conduct](CODE_OF_CONDUCT.md), a [security policy](SECURITY.md) and templates for [issues](.github/ISSUE_TEMPLATE) and [pull requests](PULL_REQUEST_TEMPLATE.md). A project's own guidance takes precedence.
 
-[Explore my repositories](https://github.com/dogitect?tab=repositories) · [Sponsor my work on GitHub](https://github.com/sponsors/dogitect)
+## Where to get in touch
+
+- **Bugs, questions and ideas** — Open an issue in the project you use. If issues are disabled, follow its contact instructions or [email me](mailto:leonxia@dogitect.com).
+- **Contributions** — [Discuss the change with me](CONTRIBUTING.md) before opening a pull request.
+- **Security vulnerabilities** — Follow the project's reporting instructions or use my [security policy](SECURITY.md). Please keep details out of public issues and pull requests.
+- **Conduct concerns** — Email [contact@dogitect.com](mailto:contact@dogitect.com) privately.
+- **Feedback on these shared files** — Email [leonxia@dogitect.com](mailto:leonxia@dogitect.com).
 
 ## Using my work
 
-I use the MIT License by default for my personal projects. Check each repository for its specific license and any exceptions.
+I use the MIT License by default for my personal projects. Check each repository for its own licence and any exceptions. The [MIT License](LICENSE) in this repository covers these community files.
 
-You’re welcome to use, modify, redistribute, and sell my MIT-licensed software. Include the copyright and permission notices in all copies or substantial portions of the software.
+You're welcome to use, modify, redistribute and sell my MIT-licensed software. Include the copyright and permission notices in all copies or substantial portions of the software.
 
-If you use one of my projects, I’d appreciate a mention in your acknowledgments. My name, Leon Xia, and a link to the project are plenty. This extra credit is optional.
+If you'd like to acknowledge my work, my name, Leon Xia, and a link to the project are plenty. This extra credit is optional.
 
-## Tell me what you built
+## About me
 
-If a project helped you, I’d love to hear what you used it for and how it worked out. Email me at [leonxia@dogitect.com](mailto:leonxia@dogitect.com). I’m also available to discuss consulting if you’re using my work in a commercial product.
+I'm Leon Xia, an AI & Cloud Solutions Architect. I share tools I use in my work, along with code and notes from research I publish on [my website](https://dogitect.com/).
 
-## Contributing
+If a project helped you, I'd love to hear what you built. [Email me](mailto:leonxia@dogitect.com) to share your experience or discuss consulting for a commercial product.
 
-Open an issue in the relevant repository to report a bug, ask a question, or suggest a change. Please discuss changes with me before opening a pull request. I maintain these projects on my own, so replies can take time and releases follow no fixed schedule.
-
-This repository provides the default [contribution guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), and [security policy](SECURITY.md) for my public repositories. This repository is licensed under the [MIT License](LICENSE).
-
-Please report vulnerabilities privately to [contact@dogitect.com](mailto:contact@dogitect.com).
+[Explore my repositories](https://github.com/dogitect?tab=repositories) · [Sponsor my work on GitHub](https://github.com/sponsors/dogitect)

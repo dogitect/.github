@@ -1,10 +1,7 @@
 # Code of Conduct
 
-This is a personal account. This code applies to issues, pull requests,
-discussions, and direct messages.
-
-For response times on ordinary issues and updates, see
-[CONTRIBUTING.md](CONTRIBUTING.md). I read reports of harmful conduct first.
+This code applies to issues, pull requests, discussions and direct messages.
+Please report harmful conduct privately to [contact@dogitect.com](mailto:contact@dogitect.com).
 
 ## Our Pledge
 
@@ -64,10 +61,8 @@ representative at an online or offline event.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the maintainer at contact@dogitect.com. I read these reports before
-other issues and review them fairly. I maintain this account on my own, so a
-reply can take time. I treat every report of harmful conduct as required.
+As the sole maintainer, I prioritise reports of harmful conduct and review
+each one fairly. My reply may take time.
 
 All community leaders are obligated to respect the privacy and security of the
 reporter of any incident.

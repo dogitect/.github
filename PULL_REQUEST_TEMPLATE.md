@@ -1,22 +1,17 @@
-## Description
+## Summary
 
-<!-- What this change does, and why. -->
+<!-- What changes for someone using the project, and why? -->
 
-## Related discussion
+## Related issue
 
-<!-- Link the issue or conversation where we agreed on this change
-     (for example, Fixes #123). I usually close a pull request
-     that does not include this context. -->
+<!-- Link the issue where we agreed on the change, for example Refs #123.
+If issues are disabled, summarise the agreed scope. Keep private messages private. -->
 
 ## Changes
 
-<!-- List the main changes in this pull request. -->
+<!-- Describe the main changes and any compatibility concerns. -->
 
--
+## Verification
 
-## Checklist
-
-- [ ] I discussed this change with the maintainer first
-- [ ] The change follows the existing project style
-- [ ] I tested the change
-- [ ] Commit messages say what changed and why
+<!-- What did you check, and what happened? What still needs to be verified?
+Remove credentials, personal data and confidential information from any evidence. -->
